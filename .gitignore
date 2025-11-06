@@ -1,0 +1,19 @@
+.venv/
+certificados_generados/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+build/
+dist/
+.eggs/
+*.egg-info/
+.env
+.env.*
+.vscode/
+.DS_Store
+*.log
+# Optional: exclude large Excel or personal files
+# certificados.xlsx
